@@ -1,6 +1,6 @@
 # ClintIA: site completo em texto
 
-Fonte: https://clintia.com.br/ · gerado em 2026-11-07
+Fonte: https://clintia.com.br/ · gerado em 2026-11-11
 
 ---
 
@@ -1162,7 +1162,7 @@ Exemplo hipotético de uma clínica que investe R$ 3.000 por mês e passou a mar
 
 Nesse exemplo o dono descobre que a base rende três vezes mais barato que o Google e que o remarketing custa 50% mais que a busca para o que devolve. Sem a coluna de canal, a leitura seria "o marketing custa R$ 3.000 e a agenda está mais ou menos".
 
-Agora o número real. Nas clínicas que implantaram o método, o **CAP médio caiu de R$ 28,80 para R$ 13,60**, uma redução de 53%, com a mesma verba. Em média, essas clínicas passaram a atender **2,5 vezes mais pacientes com o mesmo investimento**. O método atua exatamente nos pontos deste texto: resposta em minutos, corte do canal caro, uso da base e medição por paciente que pagou.
+O método atua exatamente nos pontos deste texto: resposta em minutos, corte do canal caro, uso da base e medição por paciente que pagou. É nesses pontos que o custo por paciente costuma cair sem aumentar a verba, e é por isso que a medida que importa é o paciente que pagou, não o clique.
 
 Uma armadilha que só aparece quando se mede por canal: dá para faturar mais e ganhar menos. Uma rede que acompanhamos viu o faturamento subir enquanto a fatia de particular caía de 17% para 14%. Naquela operação, o convênio pagava cerca da metade do particular e custava o dobro para atender, então a margem caiu sem ninguém perceber olhando o caixa.
 
@@ -1194,7 +1194,7 @@ Na ordem: WhatsApp pronto para responder em menos de 5 minutos, perfil no Google
 
 ### Quanto custa fazer marketing para clínica popular?
 
-Não existe valor de tabela: guias de mercado sugerem um piso de poucos milhares de reais por mês em Google Ads, mas o número que importa é quanto custa cada paciente que pagou e foi atendido (CAP). Nas clínicas que implantaram o método, o CAP médio caiu de R$ 28,80 para R$ 13,60 com o mesmo investimento.
+Não existe valor de tabela: guias de mercado sugerem um piso de poucos milhares de reais por mês em Google Ads, mas o número que importa é quanto custa cada paciente que pagou e foi atendido (CAP).
 
 ### Pode divulgar o preço da consulta?
 
@@ -1354,7 +1354,7 @@ A régua que usamos é a contribuição do primeiro atendimento, o número da ta
 2. **CAP entre a metade e o total**: aceitável se a clínica mede o retorno e o paciente de fato volta. Exige CRM e follow-up funcionando.
 3. **CAP acima da contribuição do primeiro atendimento**: a clínica está pagando para atender. Só se justifica em procedimento com retorno certo, com a conta na mão.
 
-Como referência do que é possível: nas clínicas em que implantamos o método, o CAP médio saiu de R$ 28,80 para R$ 13,60, uma queda de 53%. Com a mesma verba de mídia, essas clínicas passaram a atender cerca de 2,5 vezes mais pacientes. O resultado varia com cidade, especialidade, recepção e verba, mas a ordem de grandeza mostra o ponto: em clínica popular, o CAP se mede em dezenas de reais. Quem mede com a régua do consultório acha que está bem quando está perdendo dinheiro.
+Como ordem de grandeza: em clínica popular, o CAP se mede em dezenas de reais, e o número certo varia com cidade, especialidade, recepção e verba. Por isso a conta é sempre a da sua clínica, com o seu ticket e a sua margem. Quem mede com a régua do consultório acha que está bem quando está perdendo dinheiro.
 
 ## Como reduzir o CAP sem cortar a verba
 
@@ -1696,7 +1696,7 @@ A conta abaixo é um exemplo hipotético com premissas conservadoras. Os percent
 | Custo total | | R$ 1.000 |
 | Custo por paciente atendido | R$ 1.000 / 101 | R$ 9,90 |
 
-Para comparar: o [custo de aquisição de paciente](https://clintia.com.br/blog/custo-de-aquisicao-de-paciente/) que a gente encontra nas clínicas antes de organizar o comercial é de R$ 28,80, e depois da implantação o resultado típico é R$ 13,60. No exemplo acima a base entrega paciente a R$ 9,90, e ele já conhece a clínica.
+Para comparar, faça a conta do [custo de aquisição de paciente](https://clintia.com.br/blog/custo-de-aquisicao-de-paciente/) novo que chega por anúncio na sua clínica. No exemplo acima a base entrega paciente a R$ 9,90, e ele já conhece a clínica.
 
 Um aviso sobre essa conta: se a taxa de resposta do seu piloto der 3% em vez de 8%, o custo por atendido sobe para uns R$ 26 e ainda assim empata com a mídia. A conta não depende de otimismo. E os 101 atendimentos do exemplo são cerca de 5 por dia útil, com a fila se renovando porque novos retornos vencem o tempo todo.
 

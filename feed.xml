@@ -5,7 +5,7 @@
     <link>https://clintia.com.br/blog/</link>
     <description>Gestão comercial, marketing e operação de clínicas populares, com número e método.</description>
     <language>pt-br</language>
-    <lastBuildDate>Sat, 07 Nov 2026 01:59:50 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 11 Nov 2026 16:48:43 -0300</lastBuildDate>
     <atom:link href="https://clintia.com.br/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://clintia.com.br/assets/logo/clintia-logo-horizontal-cor-600.png</url>
@@ -425,7 +425,7 @@
 </tbody>
 </table></div>
 <p>Nesse exemplo o dono descobre que a base rende três vezes mais barato que o Google e que o remarketing custa 50% mais que a busca para o que devolve. Sem a coluna de canal, a leitura seria "o marketing custa R$ 3.000 e a agenda está mais ou menos".</p>
-<p>Agora o número real. Nas clínicas que implantaram o método, o <strong>CAP médio caiu de R$ 28,80 para R$ 13,60</strong>, uma redução de 53%, com a mesma verba. Em média, essas clínicas passaram a atender <strong>2,5 vezes mais pacientes com o mesmo investimento</strong>. O método atua exatamente nos pontos deste texto: resposta em minutos, corte do canal caro, uso da base e medição por paciente que pagou.</p>
+<p>O método atua exatamente nos pontos deste texto: resposta em minutos, corte do canal caro, uso da base e medição por paciente que pagou. É nesses pontos que o custo por paciente costuma cair sem aumentar a verba, e é por isso que a medida que importa é o paciente que pagou, não o clique.</p>
 <p>Uma armadilha que só aparece quando se mede por canal: dá para faturar mais e ganhar menos. Uma rede que acompanhamos viu o faturamento subir enquanto a fatia de particular caía de 17% para 14%. Naquela operação, o convênio pagava cerca da metade do particular e custava o dobro para atender, então a margem caiu sem ninguém perceber olhando o caixa.</p>
 <p>Como calcular o seu e qual CAP é aceitável em clínica popular está em <a href="https://clintia.com.br/blog/custo-de-aquisicao-de-paciente/">Custo de aquisição de paciente é o número que separa faturar de lucrar</a>.</p>
 <h2 id="quanto-investir-em-marketing-para-clinica-popular-e-o-que-esperar-em-90-dias">Quanto investir em marketing para clínica popular e o que esperar em 90 dias</h2>
@@ -450,7 +450,7 @@
   </details>
   <details class="faq-item">
     <summary><span>Quanto custa fazer marketing para clínica popular?</span><svg class="ico chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
-    <div class="faq-a"><p>Não existe valor de tabela: guias de mercado sugerem um piso de poucos milhares de reais por mês em Google Ads, mas o número que importa é quanto custa cada paciente que pagou e foi atendido (CAP). Nas clínicas que implantaram o método, o CAP médio caiu de R$ 28,80 para R$ 13,60 com o mesmo investimento.</p></div>
+    <div class="faq-a"><p>Não existe valor de tabela: guias de mercado sugerem um piso de poucos milhares de reais por mês em Google Ads, mas o número que importa é quanto custa cada paciente que pagou e foi atendido (CAP).</p></div>
   </details>
   <details class="faq-item">
     <summary><span>Pode divulgar o preço da consulta?</span><svg class="ico chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
@@ -729,7 +729,7 @@
 <li><strong>CAP entre a metade e o total</strong>: aceitável se a clínica mede o retorno e o paciente de fato volta. Exige CRM e follow-up funcionando.</li>
 <li><strong>CAP acima da contribuição do primeiro atendimento</strong>: a clínica está pagando para atender. Só se justifica em procedimento com retorno certo, com a conta na mão.</li>
 </ol>
-<p>Como referência do que é possível: nas clínicas em que implantamos o método, o CAP médio saiu de R$ 28,80 para R$ 13,60, uma queda de 53%. Com a mesma verba de mídia, essas clínicas passaram a atender cerca de 2,5 vezes mais pacientes. O resultado varia com cidade, especialidade, recepção e verba, mas a ordem de grandeza mostra o ponto: em clínica popular, o CAP se mede em dezenas de reais. Quem mede com a régua do consultório acha que está bem quando está perdendo dinheiro.</p>
+<p>Como ordem de grandeza: em clínica popular, o CAP se mede em dezenas de reais, e o número certo varia com cidade, especialidade, recepção e verba. Por isso a conta é sempre a da sua clínica, com o seu ticket e a sua margem. Quem mede com a régua do consultório acha que está bem quando está perdendo dinheiro.</p>
 <h2 id="como-reduzir-o-cap-sem-cortar-a-verba">Como reduzir o CAP sem cortar a verba</h2>
 <p>Cortar mídia reduz a conta de anúncio e quase sempre aumenta o CAP, porque agência e ferramenta continuam custando e chegam menos pacientes. A redução de verdade vem do que acontece depois do clique. Quatro alavancas, em ordem de custo:</p>
 <p><strong>Primeira resposta em menos de 5 minutos.</strong> O paciente de clínica popular decide rápido e, enquanto espera a sua resposta, está falando com outras clínicas do bairro. Quem responde antes fica com o paciente. Uma automação de primeira resposta no WhatsApp da clínica cobre o horário em que ninguém está no balcão e o momento em que ele está cheio.</p>
@@ -793,7 +793,7 @@
   </details>
   <details class="faq-item">
     <summary><span>Qual custo de aquisição de paciente é aceitável para uma clínica popular?</span><svg class="ico chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
-    <div class="faq-a"><p>Os benchmarks que circulam na internet (R$ 120 a R$ 350 por paciente) vêm de consultório com ticket alto e não servem para quem cobra entre R$ 60 e R$ 150 pela consulta. A régua útil é a contribuição do primeiro atendimento: CAP abaixo da metade dela é saudável. Nas clínicas em que implantamos o método, a média saiu de R$ 28,80 para R$ 13,60.</p></div>
+    <div class="faq-a"><p>Os benchmarks que circulam na internet (R$ 120 a R$ 350 por paciente) vêm de consultório com ticket alto e não servem para quem cobra entre R$ 60 e R$ 150 pela consulta. A régua útil é a contribuição do primeiro atendimento: CAP abaixo da metade dela é saudável.</p></div>
   </details>
   <details class="faq-item">
     <summary><span>Como reduzir o CAP sem cortar o investimento em marketing?</span><svg class="ico chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
@@ -1189,7 +1189,7 @@
 </tr>
 </tbody>
 </table></div>
-<p>Para comparar: o <a href="https://clintia.com.br/blog/custo-de-aquisicao-de-paciente/">custo de aquisição de paciente</a> que a gente encontra nas clínicas antes de organizar o comercial é de R$ 28,80, e depois da implantação o resultado típico é R$ 13,60. No exemplo acima a base entrega paciente a R$ 9,90, e ele já conhece a clínica.</p>
+<p>Para comparar, faça a conta do <a href="https://clintia.com.br/blog/custo-de-aquisicao-de-paciente/">custo de aquisição de paciente</a> novo que chega por anúncio na sua clínica. No exemplo acima a base entrega paciente a R$ 9,90, e ele já conhece a clínica.</p>
 <p>Um aviso sobre essa conta: se a taxa de resposta do seu piloto der 3% em vez de 8%, o custo por atendido sobe para uns R$ 26 e ainda assim empata com a mídia. A conta não depende de otimismo. E os 101 atendimentos do exemplo são cerca de 5 por dia útil, com a fila se renovando porque novos retornos vencem o tempo todo.</p>
 <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
 <div class="faq">
