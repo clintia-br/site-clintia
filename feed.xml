@@ -5,13 +5,189 @@
     <link>https://clintia.com.br/blog/</link>
     <description>Gestão comercial, marketing e operação de clínicas populares, com número e método.</description>
     <language>pt-br</language>
-    <lastBuildDate>Wed, 11 Nov 2026 16:48:43 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 15:46:51 -0300</lastBuildDate>
     <atom:link href="https://clintia.com.br/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://clintia.com.br/assets/logo/clintia-logo-horizontal-cor-600.png</url>
       <title>ClintIA · Blog</title>
       <link>https://clintia.com.br/blog/</link>
     </image>
+    <item>
+      <title>Escala 5x2 na clínica: o que muda com o fim da 6x1 e como reorganizar a equipe</title>
+      <link>https://clintia.com.br/blog/escala-5x2-na-clinica/</link>
+      <guid isPermaLink="true">https://clintia.com.br/blog/escala-5x2-na-clinica/</guid>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 -0300</pubDate>
+      <dc:creator>Bernardo Carneiro</dc:creator>
+      <category>Números e previsibilidade</category>
+      <description>O que a Emenda 141 muda na clínica a partir de 16 de dezembro: jornada, duas folgas, sábado, recepção, banco de horas, 12x36 e a conta da hora extra.</description>
+      <content:encoded><![CDATA[<blockquote>
+<p><strong>Por que escrevemos esta matéria:</strong> a pergunta apareceu na nossa comunidade de donos de clínica, na primeira semana de dezembro: "como vocês estão planejando a escala 5x2?". Juntamos aqui o que a regra diz, o que ainda está em discussão e como reorganizar a equipe, com os links oficiais para você conferir.</p>
+</blockquote>
+<h2 id="o-que-a-lei-ja-diz-hoje">O que a lei já diz hoje</h2>
+<p>A mudança está na Constituição, no artigo 7º, e não depende de lei nova para valer. O texto da emenda diz quatro pontos que mexem direto com a clínica:</p>
+<ul>
+<li>jornada normal de até 8 horas por dia e 40 horas por semana, com a transição descrita abaixo;</li>
+<li>dois dias de repouso semanal remunerado, um deles de preferência no domingo;</li>
+<li>nenhuma redução de salário, seja nominal ou proporcional, e a mesma proteção para os pisos;</li>
+<li>quem já trabalha 40 horas ou menos não tem as horas reduzidas, mas passa a ter direito às duas folgas.</li>
+</ul>
+<p>O <a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13173.htm">Decreto 13.173/2026</a> regulamentou a emenda em 19 de novembro, e a Portaria 2.041/2026 do Ministério do Trabalho trouxe as regras de repouso e de banco de horas, <a href="https://agenciagov.ebc.com.br/noticias/202611/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2-1">segundo a Agência Gov</a>.</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Tabela; role para o lado se necessário"><table>
+<thead>
+<tr>
+<th class="num">Quando</th>
+<th class="num">Horas</th>
+<th class="num">Folgas</th>
+<th class="num">Divisor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="num">Até 15/12/2026</td>
+<td class="num">44</td>
+<td class="num">1</td>
+<td class="num">220</td>
+</tr>
+<tr>
+<td class="num">De 16/12/2026</td>
+<td class="num">42</td>
+<td class="num">2</td>
+<td class="num">210</td>
+</tr>
+<tr>
+<td class="num">Um ano depois</td>
+<td class="num">40</td>
+<td class="num">2</td>
+<td class="num">200</td>
+</tr>
+</tbody>
+</table></div>
+<p>Horas é a jornada máxima por semana. Folgas são os dias de descanso remunerado por semana. O divisor é o número usado para calcular o valor da hora.</p>
+<h2 id="o-que-ainda-esta-em-discussao">O que ainda está em discussão</h2>
+<p>Nem tudo está fechado, e é aqui que muita gente se confunde.</p>
+<p><strong>Há uma liminar no STF.</strong> Em 12 de novembro de 2026, o ministro Flávio Dino decidiu em caráter provisório nas ADIs 8.041 e 8.042, propostas por confederações patronais. A decisão manteve as datas, reforçou que salário não pode cair e abriu uma saída para o primeiro ano: onde não houver acordo coletivo até 15 de dezembro de 2026, a empresa pode fazer cinco dias de até 8 horas e 24 minutos, sem pagar esses 24 minutos como hora extra, até a véspera da segunda etapa. Também deu 90 dias, a partir de 16 de dezembro, para renegociar acordos coletivos. O plenário ainda não julgou o caso, e a decisão pode mudar.</p>
+<p><strong>A regra para clínica pequena ainda não existe.</strong> A emenda permite que uma lei complementar crie transição diferente para MEI, microempresa e empresa de pequeno porte. Essa lei não foi aprovada até a data desta matéria. Enquanto ela não vier, a regra vale igual para todas.</p>
+<p><strong>Não há compensação ao empregador.</strong> Nenhuma desoneração ou ajuda para pagar a diferença foi aprovada.</p>
+<p><strong>Não há regra própria para a saúde.</strong> Nem a emenda, nem o decreto, nem as portarias tratam de clínica, hospital ou enfermagem de forma separada. Vale a regra geral, mais o que a convenção coletiva do seu sindicato disser.</p>
+<p>Por isso, consulte a convenção coletiva dos empregados em saúde da sua cidade e o seu contador antes de fechar a escala. Esta matéria explica o caminho, mas não substitui a análise do seu caso.</p>
+<div class="ad-slot ad-slot--mobile"><div class="ad-wrap ad-wrap--336x280">
+  <span class="ad-label" aria-hidden="true">publicidade</span>
+  <a class="house-ad house-ad--336x280 house-ad--light" href="https://www.proclip.com.br/apostila?utm_source=site&amp;utm_medium=banner&amp;utm_campaign=manual&amp;utm_content=336x280-escala-5x2-na-clinica" rel="noopener" data-ad="manual" data-format="336x280" aria-label="Publicidade: O Manual da Clínica Popular®, ebook com planilha de CAP, scripts de WhatsApp e comunidade">
+    <img class="house-ad-logo" src="https://clintia.com.br/assets/logo/clintia-logo-horizontal-cor-600.png" width="600" height="135" alt="" loading="lazy" decoding="async">
+    <span class="house-ad-kicker">O Manual da Clínica Popular®</span>
+    <span class="house-ad-title">Organize a recepção antes de contratar</span>
+    <span class="house-ad-line">No Manual, os scripts de WhatsApp e o processo de atendimento para a recepção render mais no horário que tem.</span>
+    <span class="btn btn-primary house-ad-btn">Conhecer o Manual</span>
+  </a>
+</div></div><h2 id="o-que-muda-na-pratica-para-a-clinica">O que muda na prática para a clínica</h2>
+<h3 id="oito-horas-por-dia-e-cinco-dias-a-conta-nao-fecha-em-42">Oito horas por dia e cinco dias: a conta não fecha em 42</h3>
+<p>A Constituição continua limitando o dia normal a 8 horas. Com dois dias de folga, sobram cinco dias, e cinco vezes oito dá 40 horas. Ou seja, para usar as 42 horas permitidas a partir de 16 de dezembro, a clínica precisa de uma das saídas que a regra prevê: o dia de 8 horas e 24 minutos da liminar, compensação por acordo ou convenção coletiva, ou hora extra paga.</p>
+<p>Na prática, muita clínica vai operar com 40 horas por pessoa já em dezembro. Planeje a escala pensando nesse número e trate as horas acima dele como exceção com regra clara.</p>
+<h3 id="a-hora-fica-mais-cara">A hora fica mais cara</h3>
+<p>O salário-hora é o salário do mês dividido por um número fixo, o divisor. O decreto definiu o divisor 210 para a jornada de 42 horas e 200 para a de 40. Com o mesmo salário, a hora normal fica cerca de 4,8% mais cara em 16 de dezembro (220 dividido por 210) e 10% mais cara um ano depois (220 dividido por 200).</p>
+<p>A hora extra é calculada em cima dessa hora nova, com adicional de pelo menos 50%, como manda o <a href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm">artigo 59 da CLT</a>. Quem resolve a escala no improviso, com hora extra todo sábado, vai pagar mais por cada uma delas.</p>
+<h3 id="quem-ja-faz-menos-de-40-horas-tambem-muda">Quem já faz menos de 40 horas também muda</h3>
+<p>Esse ponto pega muita clínica de surpresa. A recepcionista que faz seis horas por dia, de segunda a sábado, soma 36 horas e não tem as horas reduzidas. Mas passa a ter direito às duas folgas.</p>
+<p>Se as 36 horas forem para cinco dias, o dia passa de seis horas, e o <a href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm">artigo 71 da CLT</a> exige intervalo de pelo menos uma hora para quem trabalha mais de seis horas seguidas. Até seis horas, o intervalo é de 15 minutos. Na escala, isso significa uma hora a mais de pessoa fora do balcão por dia, e alguém precisa cobrir esse horário.</p>
+<p>O mesmo vale para categorias com jornada própria em lei. Os técnicos em radiologia, pela <a href="https://www.planalto.gov.br/ccivil_03/leis/l7394.htm">Lei 7.394/1985</a>, já trabalham 24 horas por semana. A carga deles não muda, mas as duas folgas entram.</p>
+<h3 id="quem-esta-fora-dessa-conta">Quem está fora dessa conta</h3>
+<p>O médico que atende como pessoa jurídica ou por repasse, sem carteira assinada, não segue a jornada da CLT. Na clínica popular, onde boa parte dos especialistas é parceira, a mudança pesa mais na recepção, na enfermagem, nos técnicos e no administrativo. Confira com o contador quem tem vínculo de emprego de fato, porque é isso que decide.</p>
+<h2 id="como-cobrir-o-sabado-e-o-horario-estendido">Como cobrir o sábado e o horário estendido</h2>
+<p>Em muita clínica popular o sábado é dia de agenda cheia, porque o paciente trabalha durante a semana. Com todo mundo trabalhando cinco dias, a clínica que abre seis precisa que as folgas caiam em dias diferentes.</p>
+<h3 id="revezamento-de-folgas">Revezamento de folgas</h3>
+<p>O modelo mais simples para um posto da recepção é ter duas pessoas com folgas trocadas. Uma trabalha de segunda a sexta. A outra, de terça a sábado. Na segunda só a primeira está no balcão, no sábado só a segunda, e de terça a sexta as duas se encontram.</p>
+<p>Esses dias com duas pessoas são o que a clínica tem de mais valioso na nova escala. Coloque-os no horário de maior movimento, use para confirmar a agenda do dia seguinte e para ligar para quem faltou ou ficou sem retorno. Explicamos essa rotina em <a href="https://clintia.com.br/blog/reativacao-de-pacientes">reativação de pacientes</a>.</p>
+<p>Um dos dois descansos deve cair, de preferência, no domingo. Em serviço que funciona no domingo, a escala precisa ser organizada por mês, e a folga deve coincidir com o domingo ao menos uma vez a cada quatro semanas fora do comércio, segundo a portaria. Para as mulheres que trabalham aos domingos, a escala é quinzenal.</p>
+<h3 id="turnos-que-se-sobrepoem">Turnos que se sobrepõem</h3>
+<p>Para a clínica que abre das 7h às 19h, um turno só não cobre o dia. Dois turnos que se encontram no meio do dia, um começando cedo e outro terminando tarde, resolvem a abertura, o fechamento e o almoço de quem está no balcão. A sobreposição deve cair no pico, e não no horário morno.</p>
+<h3 id="12x36">12x36</h3>
+<p>A escala de 12 horas de trabalho por 36 de descanso continua permitida. O <a href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm">artigo 59-A da CLT</a> aceita acordo individual escrito, convenção ou acordo coletivo. O decreto diz que, se a média do mês passar do limite semanal, as horas a mais são compensadas ou pagas como extra, conforme a convenção ou o acordo coletivo. Funciona melhor em enfermagem e em serviços abertos muitas horas por dia do que na recepção, onde 12 horas seguidas de atendimento cansam e o atendimento cai no fim do turno.</p>
+<h3 id="tempo-parcial">Tempo parcial</h3>
+<p>Contratar alguém só para o sábado e para os horários de pico é uma saída que a CLT já prevê. O <a href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm">artigo 58-A</a> permite contrato de até 30 horas semanais sem hora extra, ou até 26 horas com até seis horas extras. Quem trabalha em tempo parcial também tem direito às duas folgas.</p>
+<h3 id="banco-de-horas">Banco de horas</h3>
+<p>O banco de horas segue na CLT: por acordo individual escrito, com compensação em até seis meses, ou por convenção ou acordo coletivo, em até um ano. Pela portaria, o saldo acumulado até 15 de dezembro de 2026 é compensado ou pago conforme o acordo que o criou. As horas a partir de 16 de dezembro seguem os limites novos.</p>
+<p>O banco ajuda a absorver semana atípica, como campanha de vacina ou mutirão de exames. Ele não serve para esconder uma escala que, toda semana, precisa de mais horas do que a equipe tem.</p>
+<div class="ad-slot ad-slot--mobile"><div class="ad-wrap ad-wrap--336x280">
+  <span class="ad-label" aria-hidden="true">publicidade</span>
+  <a class="house-ad house-ad--336x280 house-ad--dark" href="https://www.proclip.com.br/apostila?utm_source=site&amp;utm_medium=banner&amp;utm_campaign=comunidade-manual&amp;utm_content=336x280-escala-5x2-na-clinica" rel="noopener" data-ad="comunidade-manual" data-format="336x280" aria-label="Publicidade: comunidade do Manual da Clínica Popular®, mais de 80 donos de clínica">
+    <img class="house-ad-logo" src="https://clintia.com.br/assets/logo/logo-clintia-branca-horizontal.png" width="1215" height="281" alt="" loading="lazy" decoding="async">
+    <span class="house-ad-kicker">Comunidade do Manual</span>
+    <span class="house-ad-title">Mais de 80 donos de clínica popular no mesmo grupo</span>
+    <span class="house-ad-line">Quem já aplica o método troca o que funcionou e o que deu errado.</span>
+    <span class="btn btn-on-dark house-ad-btn">Conhecer o Manual</span>
+  </a>
+</div></div><h2 id="como-a-recepcao-atende-o-mesmo-volume-com-menos-horas">Como a recepção atende o mesmo volume com menos horas</h2>
+<p>O volume de paciente não cai porque a lei mudou. As mensagens no WhatsApp continuam chegando no sábado à tarde e depois das 19h, e quem demora a responder perde o paciente para a clínica que respondeu primeiro. Mostramos o tamanho dessa perda em <a href="https://clintia.com.br/blog/quanto-custa-a-consulta-whatsapp">quanto custa uma consulta que fica sem resposta no WhatsApp</a>.</p>
+<p>Antes de contratar, olhe para o que a recepção faz hoje que poderia ser feito de outro jeito:</p>
+<ol>
+<li><strong>Respostas repetidas.</strong> Preço de consulta, endereço, horário e preparo de exame podem sair de mensagens prontas, revisadas, que qualquer pessoa da equipe usa.</li>
+<li><strong>Confirmação de agenda.</strong> Lembrete automático no dia anterior libera horas de ligação e reduz falta.</li>
+<li><strong>Fila sem dono.</strong> Quando ninguém sabe de quem é cada conversa, duas pessoas respondem o mesmo paciente e outra conversa fica parada. Um CRM simples, com responsável por conversa, acaba com isso.</li>
+<li><strong>Fora do horário.</strong> Uma resposta automática que avisa o horário de atendimento e já pede o nome e o que o paciente procura ajuda a recepção a começar o dia com a fila organizada.</li>
+</ol>
+<p>Cada hora que sai do trabalho repetido volta para atender quem está no balcão e quem está esperando resposta.</p>
+<h2 id="contratar-ou-reorganizar-faca-a-conta-antes">Contratar ou reorganizar: faça a conta antes</h2>
+<p>A decisão de contratar é mais segura quando você tem três números na mão.</p>
+<p><strong>1. Quantas horas a clínica fica aberta por semana.</strong> Some o horário de cada dia. Uma clínica que abre das 7h às 19h de segunda a sexta e das 7h ao meio-dia no sábado tem 65 horas de porta aberta.</p>
+<p><strong>2. Quantas pessoas cada posto precisa em cada horário.</strong> Use a agenda e o histórico do WhatsApp das últimas quatro semanas para marcar os picos. Muitas vezes, dois postos de recepção só são necessários em parte do dia.</p>
+<p><strong>3. Quantas horas a equipe atual tem.</strong> Com 40 horas por pessoa, cubra o mapa de horários e veja onde sobra e onde falta. O buraco que aparece é o que precisa ser coberto: com revezamento, com tempo parcial, com hora extra planejada ou com contratação.</p>
+<p>Leve em conta o que a escala do papel esquece: férias, atestado, intervalo de almoço e a hora de abrir e fechar o caixa. E compare o custo de cada saída. Hora extra fixa toda semana, com a hora mais cara, costuma sair mais cara que um contrato de tempo parcial bem desenhado.</p>
+<p>Se a conta mostrar que a clínica vai precisar de mais gente, vale olhar também o outro lado: quanto cada paciente novo custa e quanto ele deixa. Se a agenda cheia sustenta a contratação, ótimo. Se não sustenta, o caminho começa por baixar o <a href="https://clintia.com.br/blog/custo-de-aquisicao-de-paciente">custo de aquisição de paciente</a> e aproveitar melhor quem já está na base.</p>
+<h2 id="erros-comuns-na-troca-para-a-escala-5x2">Erros comuns na troca para a escala 5x2</h2>
+<ol>
+<li><strong>Esperar o STF decidir para mexer na escala.</strong> As datas estão mantidas. Em 16 de dezembro, a regra já vale.</li>
+<li><strong>Reduzir salário para compensar as horas.</strong> É proibido pela emenda, e a conta volta na Justiça do Trabalho.</li>
+<li><strong>Esquecer quem já faz menos de 40 horas.</strong> As duas folgas valem também para quem trabalha 36 ou 30 horas.</li>
+<li><strong>Esticar o dia sem o intervalo.</strong> Passou de seis horas, o intervalo é de pelo menos uma hora.</li>
+<li><strong>Resolver tudo com hora extra.</strong> A hora ficou mais cara, e a extra vem em cima dela.</li>
+<li><strong>Mudar a escala sem avisar e sem papel.</strong> Registre a nova escala, o acordo de banco de horas e a 12x36 por escrito, e confira a convenção coletiva do sindicato da categoria.</li>
+</ol>
+<h2 id="perguntas-frequentes">Perguntas frequentes</h2>
+<div class="faq">
+  <details class="faq-item">
+    <summary><span>A escala 6x1 acabou mesmo?</span><svg class="ico chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+    <div class="faq-a"><p>Acabou como regra geral. A Emenda Constitucional 141, promulgada em 16 de outubro de 2026, garante dois dias de descanso semanal remunerado para todo empregado com carteira assinada. A partir de 16 de dezembro de 2026, ninguém mais pode trabalhar seis dias seguidos na semana com uma folga só, salvo o que convenção ou acordo coletivo permitir como exceção.</p></div>
+  </details>
+  <details class="faq-item">
+    <summary><span>Quando a mudança começa a valer na clínica?</span><svg class="ico chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+    <div class="faq-a"><p>Em 16 de dezembro de 2026, com jornada máxima de 42 horas semanais e dois dias de descanso. Um ano depois, em 16 de dezembro do ano seguinte, o limite cai para 40 horas.</p></div>
+  </details>
+  <details class="faq-item">
+    <summary><span>Posso diminuir o salário para compensar as horas a menos?</span><svg class="ico chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+    <div class="faq-a"><p>Não. A emenda proíbe reduzir o salário, de forma nominal, proporcional ou de qualquer outro jeito, e a proteção vale também para os pisos da categoria.</p></div>
+  </details>
+  <details class="faq-item">
+    <summary><span>Quem já trabalha 36 horas por semana também ganha duas folgas?</span><svg class="ico chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+    <div class="faq-a"><p>Sim. Quem já tem jornada de 40 horas ou menos não tem redução de horas, mas passa a ter direito aos dois dias de descanso. Uma recepcionista que faz seis dias de seis horas vai precisar de outra distribuição, e jornada acima de seis horas por dia exige intervalo de pelo menos uma hora.</p></div>
+  </details>
+  <details class="faq-item">
+    <summary><span>A clínica pode continuar abrindo no sábado?</span><svg class="ico chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+    <div class="faq-a"><p>Pode. O que muda é a escala: cada pessoa trabalha no máximo cinco dias, e um dos descansos deve cair, de preferência, no domingo. Para cobrir seis dias com gente que trabalha cinco, a clínica monta revezamento, com folgas em dias diferentes.</p></div>
+  </details>
+  <details class="faq-item">
+    <summary><span>A escala 12x36 continua valendo para a equipe de saúde?</span><svg class="ico chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+    <div class="faq-a"><p>Continua. A CLT permite a 12x36 por acordo individual escrito, convenção ou acordo coletivo. O Decreto 13.173/2026 diz que, se a média do mês passar do limite semanal, as horas a mais são compensadas ou pagas como extra, nos termos da convenção ou do acordo coletivo.</p></div>
+  </details>
+  <details class="faq-item">
+    <summary><span>Clínica pequena tem regra diferente?</span><svg class="ico chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+    <div class="faq-a"><p>Ainda não. A emenda permite que uma lei complementar crie transição própria para MEI, microempresa e empresa de pequeno porte, mas essa lei não foi aprovada até a data desta matéria. Hoje a regra vale para todas.</p></div>
+  </details>
+  <details class="faq-item">
+    <summary><span>O médico parceiro entra nessa conta?</span><svg class="ico chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+    <div class="faq-a"><p>Só se for empregado com carteira assinada. O médico que atende como pessoa jurídica ou por repasse, sem vínculo de emprego, não segue a jornada da CLT. Confira o seu contrato com o contador ou o advogado.</p></div>
+  </details>
+</div>
+<h2 id="faca-hoje">Faça hoje</h2>
+<ol>
+<li><strong>Liste quem tem carteira assinada</strong> na clínica, com a jornada e os dias de trabalho de cada pessoa.</li>
+<li><strong>Marque quem trabalha seis dias por semana.</strong> Essas são as escalas que precisam mudar até 16 de dezembro.</li>
+<li><strong>Desenhe o mapa da semana</strong>, hora por hora, com quantas pessoas cada horário precisa.</li>
+<li><strong>Monte as folgas em revezamento</strong> e coloque os dias de equipe dobrada no pico.</li>
+<li><strong>Peça ao contador</strong> a convenção coletiva da categoria e a conta da hora com o divisor novo.</li>
+<li><strong>Tire da recepção o trabalho repetido</strong> antes de decidir contratar.</li>
+</ol>
+<p>Os scripts de WhatsApp e o passo a passo do atendimento para a recepção render mais estão no <a href="https://www.proclip.com.br/apostila">Manual da Clínica Popular®</a>.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Como diminuir a dependência de convênio sem esvaziar a agenda da clínica</title>
       <link>https://clintia.com.br/blog/como-diminuir-a-dependencia-de-convenio/</link>

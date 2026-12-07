@@ -1,6 +1,6 @@
 # ClintIA: site completo em texto
 
-Fonte: https://clintia.com.br/ · gerado em 2026-11-11
+Fonte: https://clintia.com.br/ · gerado em 2026-12-07
 
 ---
 
@@ -860,6 +860,155 @@ A Lei Geral de Proteção de Dados (Lei 13.709/2018) garante a você o direito d
 ## Mudanças nesta página
 
 Quando o site passar a usar uma ferramenta nova ou mudar a forma de tratar dados, esta página é atualizada e a data do topo muda junto.
+
+---
+
+# Escala 5x2 na clínica: o que muda com o fim da 6x1 e como reorganizar a equipe
+
+URL: https://clintia.com.br/blog/escala-5x2-na-clinica/
+Autor: Bernardo Carneiro · Publicado em 2026-12-07 · Categoria: Números e previsibilidade
+
+A escala 6x1 acabou como regra geral no Brasil. A [Emenda Constitucional 141](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm), promulgada em 16 de outubro de 2026, reduz a jornada máxima para 40 horas semanais e garante dois dias de descanso remunerado por semana. A mudança chega em duas etapas: a partir de **16 de dezembro de 2026**, o limite é de 42 horas e dois dias de folga; um ano depois, cai para 40 horas. Salário e piso não podem ser reduzidos. Para quem monta a escala 5x2 na clínica, a conta que pesa é a de cobrir o sábado e o horário estendido com uma equipe que trabalha cinco dias.
+
+> **Por que escrevemos esta matéria:** a pergunta apareceu na nossa comunidade de donos de clínica, na primeira semana de dezembro: "como vocês estão planejando a escala 5x2?". Juntamos aqui o que a regra diz, o que ainda está em discussão e como reorganizar a equipe, com os links oficiais para você conferir.
+
+## O que a lei já diz hoje
+
+A mudança está na Constituição, no artigo 7º, e não depende de lei nova para valer. O texto da emenda diz quatro pontos que mexem direto com a clínica:
+
+- jornada normal de até 8 horas por dia e 40 horas por semana, com a transição descrita abaixo;
+- dois dias de repouso semanal remunerado, um deles de preferência no domingo;
+- nenhuma redução de salário, seja nominal ou proporcional, e a mesma proteção para os pisos;
+- quem já trabalha 40 horas ou menos não tem as horas reduzidas, mas passa a ter direito às duas folgas.
+
+O [Decreto 13.173/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13173.htm) regulamentou a emenda em 19 de novembro, e a Portaria 2.041/2026 do Ministério do Trabalho trouxe as regras de repouso e de banco de horas, [segundo a Agência Gov](https://agenciagov.ebc.com.br/noticias/202611/governo-federal-publica-portaria-com-regras-complementares-para-aplicacao-da-escala-5x2-1).
+
+| Quando | Horas | Folgas | Divisor |
+|---|---|---|---|
+| Até 15/12/2026 | 44 | 1 | 220 |
+| De 16/12/2026 | 42 | 2 | 210 |
+| Um ano depois | 40 | 2 | 200 |
+
+Horas é a jornada máxima por semana. Folgas são os dias de descanso remunerado por semana. O divisor é o número usado para calcular o valor da hora.
+
+## O que ainda está em discussão
+
+Nem tudo está fechado, e é aqui que muita gente se confunde.
+
+**Há uma liminar no STF.** Em 12 de novembro de 2026, o ministro Flávio Dino decidiu em caráter provisório nas ADIs 8.041 e 8.042, propostas por confederações patronais. A decisão manteve as datas, reforçou que salário não pode cair e abriu uma saída para o primeiro ano: onde não houver acordo coletivo até 15 de dezembro de 2026, a empresa pode fazer cinco dias de até 8 horas e 24 minutos, sem pagar esses 24 minutos como hora extra, até a véspera da segunda etapa. Também deu 90 dias, a partir de 16 de dezembro, para renegociar acordos coletivos. O plenário ainda não julgou o caso, e a decisão pode mudar.
+
+**A regra para clínica pequena ainda não existe.** A emenda permite que uma lei complementar crie transição diferente para MEI, microempresa e empresa de pequeno porte. Essa lei não foi aprovada até a data desta matéria. Enquanto ela não vier, a regra vale igual para todas.
+
+**Não há compensação ao empregador.** Nenhuma desoneração ou ajuda para pagar a diferença foi aprovada.
+
+**Não há regra própria para a saúde.** Nem a emenda, nem o decreto, nem as portarias tratam de clínica, hospital ou enfermagem de forma separada. Vale a regra geral, mais o que a convenção coletiva do seu sindicato disser.
+
+Por isso, consulte a convenção coletiva dos empregados em saúde da sua cidade e o seu contador antes de fechar a escala. Esta matéria explica o caminho, mas não substitui a análise do seu caso.
+
+## O que muda na prática para a clínica
+
+### Oito horas por dia e cinco dias: a conta não fecha em 42
+
+A Constituição continua limitando o dia normal a 8 horas. Com dois dias de folga, sobram cinco dias, e cinco vezes oito dá 40 horas. Ou seja, para usar as 42 horas permitidas a partir de 16 de dezembro, a clínica precisa de uma das saídas que a regra prevê: o dia de 8 horas e 24 minutos da liminar, compensação por acordo ou convenção coletiva, ou hora extra paga.
+
+Na prática, muita clínica vai operar com 40 horas por pessoa já em dezembro. Planeje a escala pensando nesse número e trate as horas acima dele como exceção com regra clara.
+
+### A hora fica mais cara
+
+O salário-hora é o salário do mês dividido por um número fixo, o divisor. O decreto definiu o divisor 210 para a jornada de 42 horas e 200 para a de 40. Com o mesmo salário, a hora normal fica cerca de 4,8% mais cara em 16 de dezembro (220 dividido por 210) e 10% mais cara um ano depois (220 dividido por 200).
+
+A hora extra é calculada em cima dessa hora nova, com adicional de pelo menos 50%, como manda o [artigo 59 da CLT](https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm). Quem resolve a escala no improviso, com hora extra todo sábado, vai pagar mais por cada uma delas.
+
+### Quem já faz menos de 40 horas também muda
+
+Esse ponto pega muita clínica de surpresa. A recepcionista que faz seis horas por dia, de segunda a sábado, soma 36 horas e não tem as horas reduzidas. Mas passa a ter direito às duas folgas.
+
+Se as 36 horas forem para cinco dias, o dia passa de seis horas, e o [artigo 71 da CLT](https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm) exige intervalo de pelo menos uma hora para quem trabalha mais de seis horas seguidas. Até seis horas, o intervalo é de 15 minutos. Na escala, isso significa uma hora a mais de pessoa fora do balcão por dia, e alguém precisa cobrir esse horário.
+
+O mesmo vale para categorias com jornada própria em lei. Os técnicos em radiologia, pela [Lei 7.394/1985](https://www.planalto.gov.br/ccivil_03/leis/l7394.htm), já trabalham 24 horas por semana. A carga deles não muda, mas as duas folgas entram.
+
+### Quem está fora dessa conta
+
+O médico que atende como pessoa jurídica ou por repasse, sem carteira assinada, não segue a jornada da CLT. Na clínica popular, onde boa parte dos especialistas é parceira, a mudança pesa mais na recepção, na enfermagem, nos técnicos e no administrativo. Confira com o contador quem tem vínculo de emprego de fato, porque é isso que decide.
+
+## Como cobrir o sábado e o horário estendido
+
+Em muita clínica popular o sábado é dia de agenda cheia, porque o paciente trabalha durante a semana. Com todo mundo trabalhando cinco dias, a clínica que abre seis precisa que as folgas caiam em dias diferentes.
+
+### Revezamento de folgas
+
+O modelo mais simples para um posto da recepção é ter duas pessoas com folgas trocadas. Uma trabalha de segunda a sexta. A outra, de terça a sábado. Na segunda só a primeira está no balcão, no sábado só a segunda, e de terça a sexta as duas se encontram.
+
+Esses dias com duas pessoas são o que a clínica tem de mais valioso na nova escala. Coloque-os no horário de maior movimento, use para confirmar a agenda do dia seguinte e para ligar para quem faltou ou ficou sem retorno. Explicamos essa rotina em [reativação de pacientes](https://clintia.com.br/blog/reativacao-de-pacientes).
+
+Um dos dois descansos deve cair, de preferência, no domingo. Em serviço que funciona no domingo, a escala precisa ser organizada por mês, e a folga deve coincidir com o domingo ao menos uma vez a cada quatro semanas fora do comércio, segundo a portaria. Para as mulheres que trabalham aos domingos, a escala é quinzenal.
+
+### Turnos que se sobrepõem
+
+Para a clínica que abre das 7h às 19h, um turno só não cobre o dia. Dois turnos que se encontram no meio do dia, um começando cedo e outro terminando tarde, resolvem a abertura, o fechamento e o almoço de quem está no balcão. A sobreposição deve cair no pico, e não no horário morno.
+
+### 12x36
+
+A escala de 12 horas de trabalho por 36 de descanso continua permitida. O [artigo 59-A da CLT](https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm) aceita acordo individual escrito, convenção ou acordo coletivo. O decreto diz que, se a média do mês passar do limite semanal, as horas a mais são compensadas ou pagas como extra, conforme a convenção ou o acordo coletivo. Funciona melhor em enfermagem e em serviços abertos muitas horas por dia do que na recepção, onde 12 horas seguidas de atendimento cansam e o atendimento cai no fim do turno.
+
+### Tempo parcial
+
+Contratar alguém só para o sábado e para os horários de pico é uma saída que a CLT já prevê. O [artigo 58-A](https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm) permite contrato de até 30 horas semanais sem hora extra, ou até 26 horas com até seis horas extras. Quem trabalha em tempo parcial também tem direito às duas folgas.
+
+### Banco de horas
+
+O banco de horas segue na CLT: por acordo individual escrito, com compensação em até seis meses, ou por convenção ou acordo coletivo, em até um ano. Pela portaria, o saldo acumulado até 15 de dezembro de 2026 é compensado ou pago conforme o acordo que o criou. As horas a partir de 16 de dezembro seguem os limites novos.
+
+O banco ajuda a absorver semana atípica, como campanha de vacina ou mutirão de exames. Ele não serve para esconder uma escala que, toda semana, precisa de mais horas do que a equipe tem.
+
+## Como a recepção atende o mesmo volume com menos horas
+
+O volume de paciente não cai porque a lei mudou. As mensagens no WhatsApp continuam chegando no sábado à tarde e depois das 19h, e quem demora a responder perde o paciente para a clínica que respondeu primeiro. Mostramos o tamanho dessa perda em [quanto custa uma consulta que fica sem resposta no WhatsApp](https://clintia.com.br/blog/quanto-custa-a-consulta-whatsapp).
+
+Antes de contratar, olhe para o que a recepção faz hoje que poderia ser feito de outro jeito:
+
+1. **Respostas repetidas.** Preço de consulta, endereço, horário e preparo de exame podem sair de mensagens prontas, revisadas, que qualquer pessoa da equipe usa.
+2. **Confirmação de agenda.** Lembrete automático no dia anterior libera horas de ligação e reduz falta.
+3. **Fila sem dono.** Quando ninguém sabe de quem é cada conversa, duas pessoas respondem o mesmo paciente e outra conversa fica parada. Um CRM simples, com responsável por conversa, acaba com isso.
+4. **Fora do horário.** Uma resposta automática que avisa o horário de atendimento e já pede o nome e o que o paciente procura ajuda a recepção a começar o dia com a fila organizada.
+
+Cada hora que sai do trabalho repetido volta para atender quem está no balcão e quem está esperando resposta.
+
+## Contratar ou reorganizar: faça a conta antes
+
+A decisão de contratar é mais segura quando você tem três números na mão.
+
+**1. Quantas horas a clínica fica aberta por semana.** Some o horário de cada dia. Uma clínica que abre das 7h às 19h de segunda a sexta e das 7h ao meio-dia no sábado tem 65 horas de porta aberta.
+
+**2. Quantas pessoas cada posto precisa em cada horário.** Use a agenda e o histórico do WhatsApp das últimas quatro semanas para marcar os picos. Muitas vezes, dois postos de recepção só são necessários em parte do dia.
+
+**3. Quantas horas a equipe atual tem.** Com 40 horas por pessoa, cubra o mapa de horários e veja onde sobra e onde falta. O buraco que aparece é o que precisa ser coberto: com revezamento, com tempo parcial, com hora extra planejada ou com contratação.
+
+Leve em conta o que a escala do papel esquece: férias, atestado, intervalo de almoço e a hora de abrir e fechar o caixa. E compare o custo de cada saída. Hora extra fixa toda semana, com a hora mais cara, costuma sair mais cara que um contrato de tempo parcial bem desenhado.
+
+Se a conta mostrar que a clínica vai precisar de mais gente, vale olhar também o outro lado: quanto cada paciente novo custa e quanto ele deixa. Se a agenda cheia sustenta a contratação, ótimo. Se não sustenta, o caminho começa por baixar o [custo de aquisição de paciente](https://clintia.com.br/blog/custo-de-aquisicao-de-paciente) e aproveitar melhor quem já está na base.
+
+## Erros comuns na troca para a escala 5x2
+
+1. **Esperar o STF decidir para mexer na escala.** As datas estão mantidas. Em 16 de dezembro, a regra já vale.
+2. **Reduzir salário para compensar as horas.** É proibido pela emenda, e a conta volta na Justiça do Trabalho.
+3. **Esquecer quem já faz menos de 40 horas.** As duas folgas valem também para quem trabalha 36 ou 30 horas.
+4. **Esticar o dia sem o intervalo.** Passou de seis horas, o intervalo é de pelo menos uma hora.
+5. **Resolver tudo com hora extra.** A hora ficou mais cara, e a extra vem em cima dela.
+6. **Mudar a escala sem avisar e sem papel.** Registre a nova escala, o acordo de banco de horas e a 12x36 por escrito, e confira a convenção coletiva do sindicato da categoria.
+
+<!-- faq: o gerador renderiza aqui o bloco "Perguntas frequentes" a partir do frontmatter `faq`, antes de "Faça hoje" -->
+
+## Faça hoje
+
+1. **Liste quem tem carteira assinada** na clínica, com a jornada e os dias de trabalho de cada pessoa.
+2. **Marque quem trabalha seis dias por semana.** Essas são as escalas que precisam mudar até 16 de dezembro.
+3. **Desenhe o mapa da semana**, hora por hora, com quantas pessoas cada horário precisa.
+4. **Monte as folgas em revezamento** e coloque os dias de equipe dobrada no pico.
+5. **Peça ao contador** a convenção coletiva da categoria e a conta da hora com o divisor novo.
+6. **Tire da recepção o trabalho repetido** antes de decidir contratar.
+
+Os scripts de WhatsApp e o passo a passo do atendimento para a recepção render mais estão no [Manual da Clínica Popular®](https://www.proclip.com.br/apostila).
 
 ---
 
